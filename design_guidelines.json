@@ -1,0 +1,150 @@
+{
+  "theme_and_archetype": {
+    "domain": "Developer Tools / Performance",
+    "theme": "Dark",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) - Dark Terminal Variant",
+    "reasoning": "A developer profiling tool demands extreme clarity, authority, and data legibility. A dark, high-contrast aesthetic with sharp edges, technical grids, and signal colors (red/yellow/green) for performance metrics creates a premium 'Control Room' feel without being a generic SaaS template."
+  },
+  "typography": {
+    "strategy": "The 'Old Money Tech' & 'Swiss Brutalist' Hybrid. Expressive headers, sterile tech body, strict monospace for data.",
+    "fonts": {
+      "headings": {
+        "family": "'Cabinet Grotesk', sans-serif",
+        "weights": ["300", "500", "800"],
+        "usage": "Page titles, large metric callouts. Always tracking-tight."
+      },
+      "body": {
+        "family": "'IBM Plex Sans', sans-serif",
+        "weights": ["400", "500"],
+        "usage": "General UI text, descriptions, standard data labels."
+      },
+      "mono": {
+        "family": "'JetBrains Mono', monospace",
+        "weights": ["400", "700"],
+        "usage": "Metric numbers, HTTP timings, code snippets, network tags."
+      }
+    },
+    "hierarchy_rules": [
+      "H1 (Hero/Main Heading): text-4xl sm:text-5xl, tracking-tighter, font-black",
+      "Metrics: text-3xl to text-5xl font-mono tracking-tight",
+      "Overlines/Labels: text-xs uppercase tracking-[0.2em] text-zinc-400 font-mono",
+      "Body: text-sm leading-relaxed text-zinc-300"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#0A0A0A",
+      "surface_hover": "#141414",
+      "border": "#27272A",
+      "text_primary": "#FAFAFA",
+      "text_secondary": "#A1A1AA",
+      "brand_primary": "#FFFFFF",
+      "brand_primary_foreground": "#000000"
+    },
+    "performance_signals": {
+      "fast_success": "#00E599",
+      "warning_average": "#FFB020",
+      "slow_critical": "#FF4A4A"
+    },
+    "ai_accent": {
+      "glow": "rgba(0, 229, 255, 0.15)",
+      "text": "#00E5FF",
+      "border": "#00E5FF"
+    },
+    "rules": [
+      "Never use pure black #000000 without texture. Use #050505 as the main base layer.",
+      "Primary CTA buttons are stark white (#FFFFFF) with black text for absolute high contrast.",
+      "Performance metrics MUST use the signal colors explicitly to guide the eye.",
+      "Grid borders must be subtle #27272A (zinc-800)."
+    ]
+  },
+  "spacing_and_layout": {
+    "strategy": "The 'Control Room' Grid (Mode B). Dense, functional, scanning-optimized.",
+    "grid_system": {
+      "base": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-1 md:gap-4",
+      "panels": {
+        "sidebar_history": "col-span-12 md:col-span-3 lg:col-span-2",
+        "main_stage": "col-span-12 md:col-span-9 lg:col-span-10"
+      }
+    },
+    "bento_metrics": "Use a 1px border grid system: A parent div with `gap-px bg-zinc-800` containing children with `bg-[#0A0A0A]`. This naturally creates perfect 1px sharp borders.",
+    "padding": "Generous internal padding for major sections (p-6 to p-8), tighter padding for dense data rows (p-3)."
+  },
+  "surfaces": {
+    "strategy": "Grid Borders (The 'Technical' Look). Expose the skeleton.",
+    "cards": {
+      "background": "bg-[#0A0A0A]",
+      "border": "border border-zinc-800",
+      "radius": "rounded-none",
+      "shadow": "shadow-none"
+    },
+    "ai_panel": {
+      "background": "bg-[#050505]",
+      "border": "border border-[#00E5FF]/30",
+      "effect": "Use the provided ai_insights_bg image as a subtle background layer with opacity-20. Optional top border accent: border-t-2 border-t-[#00E5FF]. Inner glow: drop-shadow-[0_0_8px_rgba(0,229,255,0.2)]"
+    },
+    "inputs": {
+      "style": "bg-transparent border-b border-zinc-700 hover:border-zinc-500 focus:border-white rounded-none px-0 py-2 focus:ring-0 focus:outline-none transition-colors",
+      "font": "font-mono text-lg text-white"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-white text-black rounded-none px-6 py-2 font-medium hover:bg-zinc-200 transition-colors",
+      "secondary": "bg-transparent border border-zinc-800 text-white rounded-none px-6 py-2 hover:bg-zinc-900 transition-colors",
+      "ghost": "bg-transparent text-zinc-400 hover:text-white hover:bg-zinc-900 rounded-none transition-colors"
+    },
+    "tables": {
+      "header": "text-xs font-mono uppercase tracking-[0.2em] text-zinc-500 border-b border-zinc-800 pb-2 text-left",
+      "row": "border-b border-zinc-800/50 hover:bg-zinc-900/50 transition-colors",
+      "cell": "py-3 font-mono text-sm text-zinc-300"
+    },
+    "charts": {
+      "library": "recharts",
+      "styling": "Use performance_signals colors for lines/bars. Remove grid lines except faint horizontal guides (stroke='#27272A', strokeDasharray='3 3'). Tooltips must have sharp #0A0A0A backgrounds, zinc-800 borders, and rounded-none."
+    },
+    "code_snippet": {
+      "background": "bg-[#050505]",
+      "text": "text-sm font-mono text-zinc-300",
+      "padding": "p-4",
+      "border": "border border-zinc-800 rounded-none"
+    }
+  },
+  "media_and_icons": {
+    "icons": {
+      "library": "@phosphor-icons/react",
+      "style": "Use `weight='regular'` or `weight='light'` for a technical, precise feel. Do not use chunky icons."
+    },
+    "images": [
+      {
+        "category": "AI Insights Background",
+        "description": "Abstract dark background texture with subtle data lines to use behind the AI Insights Panel.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/981661a9-7935-4405-a9f4-29788d66650f/images/841c967cdd9fbfb656cacc27e1a6daa08b738dd1b91a7d0e5a86c9ee54d90008.png",
+        "usage": "Set as absolute background image in the AI Insights card, `object-cover`, `opacity-20` to `opacity-30`, with a dark gradient overlay if needed to ensure text contrast."
+      }
+    ]
+  },
+  "pages_and_views": {
+    "dashboard_layout": {
+      "sidebar": "History of profiling sessions. Simple mono-spaced list of URLs/files and timestamps, separated by 1px borders.",
+      "top_bar": "Large URL / Code input mechanism. Terminal-like entry. Focus on making the input massive and commanding.",
+      "main_content": {
+        "row_1": "Core Web Vitals Bento Grid (4 metrics side-by-side using the 1px grid line technique). Each box prominently displays the metric value in JetBrains Mono, colored by its performance signal.",
+        "row_2": "Side-by-side: AI Insights Panel (with glowing cyan accents and custom background image) next to a Radar Chart for Web Vitals.",
+        "row_3": "HTTP Timings breakdown (waterfall or stacked bar chart) + Code execution stats / Iteration benchmarks."
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Execute `yarn add @phosphor-icons/react recharts`.",
+    "Import fonts into global CSS: Cabinet Grotesk (from Fontshare), IBM Plex Sans, and JetBrains Mono (from Google Fonts). e.g., `<link href='https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,500,700,400,300,900&display=swap' rel='stylesheet'>` and `<link href='https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap' rel='stylesheet'>`",
+    "Enforce `rounded-none` on ALL components (Cards, Buttons, Inputs) to achieve the brutalist technical look.",
+    "Implement the bento grid for Web Vitals using the '1px grid lines' trick: parent has `gap-px bg-zinc-800`, children have `bg-[#0A0A0A]`.",
+    "Ensure ALL interactive elements have `data-testid` attributes (e.g., `data-testid='run-profiler-btn'`).",
+    "For the AI Insights Panel, apply the provided `ai_insights_bg` URL as a background layer, keeping the text contrast extremely high.",
+    "Do NOT use standard blue for primary actions. Use white for primary CTAs and Electric Cyan (#00E5FF) for AI-related actions."
+  ]
+}
+
